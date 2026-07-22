@@ -11,7 +11,7 @@ export default function Intro() {
                     Hello visitor
                 </p>
                 <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl xl:text-7xl">
-                    I'm <span className="text-indigo-500">Varun</span>
+                    I'm <span className="text-indigo-400">Varun</span>
                 </h1>
                 <div className="mt-3 sm:mt-4" style={{ fontSize: '20px', fontWeight: '700' }}>
                     <Typewriter

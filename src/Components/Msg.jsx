@@ -36,7 +36,7 @@ export default function Msg() {
                     <div className="chat-header mb-1 text-sm font-medium text-slate-300 sm:mb-2">
                         Me <time className="ml-1 text-[10px] opacity-50 sm:text-xs">{mountTime}</time>
                     </div>
-                    <div className="chat-bubble bg-indigo-600 text-right text-sm text-white sm:text-base">
+                    <div className="chat-bubble bg-indigo-500 text-right text-sm text-white sm:text-base">
                         Access granted. Welcome to my portfolio!
                     </div>
                     <div className="chat-footer opacity-50 text-slate-400">
