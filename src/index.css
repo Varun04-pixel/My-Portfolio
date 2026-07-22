@@ -1,0 +1,43 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  background-color: #020617;
+  color: #f8fafc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+section {
+  scroll-margin-top: 5rem;
+}
+
+button,
+a,
+input,
+textarea,
+select {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Enables smooth 3D tilting space for hover-3d cards */
+.hover-3d {
+  perspective: 1000px;
+}
+
+.hover-3d > .card {
+  transition: transform 0.2s ease-out, box-shadow 0.2s ease-out;
+  transform-style: preserve-3d;
+}
+
+.hover-3d:hover > .card {
+  transform: rotateX(8deg) rotateY(-8deg) translateZ(10px);
+}
