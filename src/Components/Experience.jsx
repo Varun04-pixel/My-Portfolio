@@ -1,7 +1,7 @@
 export default function Experience() {
     return (
         <div className="mx-auto my-6 max-w-7xl px-4 sm:px-6 lg:px-8">
-            <h2 className="mb-10 text-center text-3xl font-bold text-indigo-400 underline decoration-white underline-offset-10">
+            <h2 className="mb-10 text-center text-3xl font-bold text-emerald-400 underline decoration-white underline-offset-10">
                 <span className="relative inline-block before:absolute before:-inset-1 before:block before:-skew-y-3 before:bg-indigo-400">
                     <span className="relative text-white dark:text-gray-950">Experience</span>
                 </span>
@@ -12,7 +12,7 @@ export default function Experience() {
                         <svg
                             xmlns="http://www.w3.org/2000/svg"
                             viewBox="0 0 20 20"
-                            className="h-5 w-5 fill-indigo-400 animate-pulse "
+                            className="h-5 w-5 fill-emerald-400 animate-pulse "
                         >
 
                             <path
@@ -38,7 +38,7 @@ export default function Experience() {
                         <svg
                             xmlns="http://www.w3.org/2000/svg"
                             viewBox="0 0 20 20"
-                            className="h-5 w-5 fill-indigo-400"
+                            className="h-5 w-5 fill-emerald-400"
                         >
                             <path
                                 fillRule="evenodd"
@@ -64,7 +64,7 @@ export default function Experience() {
                         <svg
                             xmlns="http://www.w3.org/2000/svg"
                             viewBox="0 0 20 20"
-                            className="h-5 w-5 fill-indigo-400"
+                            className="h-5 w-5 fill-emerald-400"
                         >
                             <path
                                 fillRule="evenodd"
@@ -89,7 +89,7 @@ export default function Experience() {
                         <svg
                             xmlns="http://www.w3.org/2000/svg"
                             viewBox="0 0 20 20"
-                            className="h-5 w-5 fill-indigo-400"
+                            className="h-5 w-5 fill-emerald-400"
                         >
                             <path
                                 fillRule="evenodd"

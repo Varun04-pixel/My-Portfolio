@@ -104,7 +104,7 @@ export default function ProjectsTerminal() {
   const active = projectList.find((p) => p.id === activeId) || projectList[0];
 
   return (
-    <section id="projects" className="bg-slate-950 px-4 py-16 font-mono sm:px-8 md:px-12 lg:px-24 lg:py-20">
+    <section id="projects" className="bg-emerald-950/6 px-4 py-16 font-mono sm:px-8 md:px-12 lg:px-24 lg:py-20">
       <div className="max-w-6xl mx-auto">
         
         {/* Section Title */}
@@ -233,7 +233,7 @@ export default function ProjectsTerminal() {
                       href={active.live}
                       target="_blank"
                       rel="noreferrer"
-                      className="flex items-center gap-1.5 rounded-lg bg-indigo-600/90 px-3 py-2 font-semibold text-white transition hover:bg-indigo-500 sm:px-4"
+                      className="flex items-center gap-1.5 rounded-lg bg-emerald-600/90 px-3 py-2 font-semibold text-white transition hover:bg-emerald-500 sm:px-4"
                     >
                       <span>Launch Live Demo</span>
                       <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">

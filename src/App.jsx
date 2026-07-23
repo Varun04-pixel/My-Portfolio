@@ -12,7 +12,7 @@ import ContactSection from "./Components/Contact";
 
 function App() {
   return (
-    <div className="min-h-screen overflow-x-hidden text-white bg-slate-950">
+    <div className="min-h-screen overflow-x-hidden text-white bg-emerald-950/50">
       <Navbar />
       <section className="relative min-h-screen w-full overflow-hidden flex flex-col-reverse items-center justify-center gap-8 px-4 py-20 sm:px-8 md:px-12 lg:flex-row lg:justify-between lg:gap-12 lg:px-16 xl:px-24">
         <ParticlesBackground />

@@ -4,7 +4,7 @@ export default function Msg() {
     const [mountTime] = useState(() => new Date().toLocaleTimeString());
     return (
         <div className="flex w-full justify-center">
-            <div className="flex w-full max-w-md flex-col space-y-3 rounded-2xl border border-slate-800 bg-slate-900/60 p-3 shadow-2xl backdrop-blur-sm sm:space-y-4 sm:p-6">
+            <div className="flex w-full max-w-md flex-col space-y-3 rounded-2xl border border-emerald-500/30 bg-emerald-950/50 p-3 shadow-2xl backdrop-blur-sm sm:space-y-4 sm:p-6">
                 <div className="chat chat-start w-full">
                     <div className="chat-image avatar">
                         <div className="avatar avatar-placeholder">
@@ -16,7 +16,7 @@ export default function Msg() {
                     <div className="chat-header mb-1 text-sm font-medium text-slate-300 sm:mb-2">
                         Terminal <time className="ml-1 text-[10px] opacity-50 sm:text-xs">{mountTime}</time>
                     </div>
-                    <div className="chat-bubble border border-slate-700 bg-slate-800 text-sm text-slate-100 sm:text-base">
+                    <div className="chat-bubble bg-[#020618] text-sm text-slate-100 sm:text-base">
                         Portfolio access requested. Initiating security scan...
                     </div>
                     <div className="chat-footer mt-1 opacity-50 text-slate-400">
@@ -36,7 +36,7 @@ export default function Msg() {
                     <div className="chat-header mb-1 text-sm font-medium text-slate-300 sm:mb-2">
                         Me <time className="ml-1 text-[10px] opacity-50 sm:text-xs">{mountTime}</time>
                     </div>
-                    <div className="chat-bubble bg-indigo-500 text-right text-sm text-white sm:text-base">
+                    <div className="chat-bubble bg-emerald-500/20 text-right text-sm text-white sm:text-base">
                         Access granted. Welcome to my portfolio!
                     </div>
                     <div className="chat-footer opacity-50 text-slate-400">

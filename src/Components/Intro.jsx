@@ -7,11 +7,11 @@ export default function Intro() {
 
             {/* --- LEFT COLUMN: INTRO TEXT --- */}
             <div className="mx-auto max-w-xl text-center pointer-events-none lg:mx-0 lg:text-left">
-                <p className="mb-2 text-base font-semibold tracking-[0.25em] text-indigo-400 uppercase sm:text-lg">
+                <p className="mb-2 text-base font-semibold tracking-[0.25em] text-emerald-400 uppercase sm:text-lg">
                     Hello visitor
                 </p>
                 <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl xl:text-7xl">
-                    I'm <span className="text-indigo-400">Varun</span>
+                    I'm <span className="text-emerald-400">Varun</span>
                 </h1>
                 <div className="mt-3 sm:mt-4" style={{ fontSize: '20px', fontWeight: '700' }}>
                     <Typewriter
@@ -30,13 +30,13 @@ export default function Intro() {
                 <div className="mt-6 flex flex-col gap-3 pointer-events-auto sm:mt-8 sm:flex-row">
                     <a
                         href="#about"
-                        className="rounded-xl bg-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow-lg transition hover:bg-indigo-500 sm:px-6 sm:text-base"
+                        className="rounded-xl bg-emerald-500/20 px-5 py-3 text-sm font-semibold text-white shadow-lg transition hover:bg-emerald-500 sm:px-6 sm:text-base"
                     >
                         {"$"} About Me
                     </a>
                     <a
                         href="#projects"
-                        className="rounded-xl border border-slate-700 px-5 py-3 text-sm font-semibold text-slate-300 transition hover:bg-slate-900 sm:px-6 sm:text-base"
+                        className="rounded-xl border bg-emerald-950/50 border-emerald-500/40 px-5 py-3 text-sm font-semibold text-slate-300 transition hover:bg-emerald-900 sm:px-6 sm:text-base"
                     >
                         View my Work
                     </a>

@@ -1,14 +1,14 @@
 export default function About() {
     return (
-        <div id="about" className="min-h-screen border-t border-slate-900 bg-slate-950 px-4 py-16 sm:px-12 md:px-16 lg:px-24 lg:py-20">
+        <div id="about" className="min-h-screen bg-emerald-950/6 px-4 py-16 sm:px-12 md:px-16 lg:px-24 lg:py-20">
             <div className="mx-auto max-w-7xl">
-                <h2 className="mb-8 text-3xl font-bold sm:mb-10"><span className="text-indigo-400">//</span> About Me</h2>
+                <h2 className="mb-8 text-3xl font-bold sm:mb-10"><span className="text-emerald-400">//</span> About Me</h2>
 
                 <div className="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:gap-8">
-                    <div className="w-full rounded-2xl border border-slate-800/80 bg-slate-900/70 p-3 shadow-2xl lg:col-span-8">
+                    <div className="w-full rounded-2xl border border-emerald-800/80 bg-emerald-900/70 p-3 shadow-2xl lg:col-span-8">
                         <div style={{ backgroundColor: "#020618" }} className="mockup-browser w-full border border-base-300 shadow-2xl">
                             <div className="mockup-browser-toolbar">
-                                <div className="input border border-base-300">https://varun.async/about</div>
+                                <div className="input border border-base-300">https://varun-async-portfolio.vercel.app/#about</div>
                             </div>
                             <div className="flex min-h-72 flex-col justify-center space-y-3 border-t border-base-300 p-4 sm:min-h-96 sm:space-y-4 sm:p-8 lg:p-10">
                                 <p className="text-sm leading-relaxed text-slate-300 sm:text-base lg:text-lg">
@@ -28,7 +28,7 @@ export default function About() {
                     </div>
 
                     <div className="w-full lg:col-span-4">
-                        <div className="mockup-code w-full border border-slate-800 bg-slate-900/80 text-sm font-mono shadow-2xl">
+                        <div className="mockup-code w-full border border-slate-800 bg-[#020618] text-sm font-mono shadow-2xl">
                             <pre data-prefix="$"><code>npm i Curiosity</code></pre>
                             <pre data-prefix=">" className="text-warning"><code>installing...</code></pre>
                             <pre data-prefix=">" className="text-success"><code>Done!</code></pre>

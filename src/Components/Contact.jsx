@@ -71,7 +71,7 @@ export default function ContactSection() {
                                     </div>
                                     <a
                                         href="mailto:varunshinde04vrn@gmail.com"
-                                        className="text-sm font-bold text-slate-100 transition hover:text-indigo-400 sm:text-base"
+                                        className="text-sm font-bold text-slate-100 transition hover:text-emerald-400 sm:text-base"
                                     >
                                         varunshinde04vrn@gmail.com
                                     </a>
@@ -94,7 +94,7 @@ export default function ContactSection() {
                                         <div className="mb-2 text-[11px] font-semibold uppercase tracking-widest text-slate-400">
                                             GITHUB
                                         </div>
-                                        <div className="text-xs font-bold text-slate-100 transition group-hover:text-indigo-300">
+                                        <div className="text-xs font-bold text-slate-100 transition group-hover:text-emerald-300">
                                             varun_async
                                         </div>
                                     </div>
@@ -111,7 +111,7 @@ export default function ContactSection() {
                                         <div className="mb-2 text-[11px] font-semibold uppercase tracking-widest text-slate-400">
                                             LINKEDIN
                                         </div>
-                                        <div className="text-xs font-bold text-slate-100 transition group-hover:text-indigo-300">
+                                        <div className="text-xs font-bold text-slate-100 transition group-hover:text-emerald-300">
                                             Varun Shinde
                                         </div>
                                     </div>
@@ -171,7 +171,7 @@ export default function ContactSection() {
                                             name="from_name"
                                             required
                                             placeholder="your name"
-                                            className="w-full bg-[#0b0f17] border border-slate-800/80 rounded-xl px-4 py-3 text-xs text-slate-200 placeholder-slate-600 focus:outline-none focus:border-indigo-500/80 transition-colors"
+                                            className="w-full bg-[#0b0f17] border border-slate-800/80 rounded-xl px-4 py-3 text-xs text-slate-200 placeholder-slate-600 focus:outline-none focus:border-emerald-500/80 transition-colors"
                                         />
                                     </div>
 
@@ -186,7 +186,7 @@ export default function ContactSection() {
                                             name="from_email"
                                             required
                                             placeholder="your email address"
-                                            className="w-full bg-[#0b0f17] border border-slate-800/80 rounded-xl px-4 py-3 text-xs text-slate-200 placeholder-slate-600 focus:outline-none focus:border-indigo-500/80 transition-colors"
+                                            className="w-full bg-[#0b0f17] border border-slate-800/80 rounded-xl px-4 py-3 text-xs text-slate-200 placeholder-slate-600 focus:outline-none focus:border-emerald-500/80 transition-colors"
                                         />
                                     </div>
 
@@ -201,7 +201,7 @@ export default function ContactSection() {
                                             required
                                             rows="4"
                                             placeholder="write your message here..."
-                                            className="w-full bg-[#0b0f17] border border-slate-800/80 rounded-xl px-4 py-3 text-xs text-slate-200 placeholder-slate-600 focus:outline-none focus:border-indigo-500/80 transition-colors resize-none"
+                                            className="w-full bg-[#0b0f17] border border-slate-800/80 rounded-xl px-4 py-3 text-xs text-slate-200 placeholder-slate-600 focus:outline-none focus:border-emerald-500/80 transition-colors resize-none"
                                         ></textarea>
                                     </div>
 
@@ -209,7 +209,7 @@ export default function ContactSection() {
                                     <button
                                         type="submit"
                                         disabled={loading}
-                                        className="w-full py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 disabled:bg-indigo-900/50 text-white font-bold text-xs tracking-wider transition-colors flex items-center justify-center gap-2"
+                                        className="w-full py-3 rounded-xl bg-emerald-500/20 hover:bg-emerald-400 disabled:bg-indigo-900/50 text-white font-bold text-xs tracking-wider transition-colors flex items-center justify-center gap-2"
                                     >
                                         {loading ? (
                                             <span>SENDING...</span>

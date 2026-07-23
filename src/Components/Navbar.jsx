@@ -24,7 +24,7 @@ export default function Navbar() {
     >
       {/* Glossy Bar Container (re-enables pointer events for buttons/links) */}
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 mt-2">
-        <div className="relative flex h-16 items-center justify-between rounded-2xl bg-slate-900/30 backdrop-blur-[3px] border border-white/10 px-4 shadow-lg pointer-events-auto">
+        <div className="relative flex h-16 items-center justify-between rounded-2xl bg-emerald-950/50 backdrop-blur-[3px] border border-white/10 px-4 shadow-lg pointer-events-auto">
           
           {/* Mobile Menu Button */}
           <div className="absolute inset-y-0 right-0 flex items-center pr-2 sm:hidden">
@@ -37,7 +37,7 @@ export default function Navbar() {
           
           {/* Brand Logo & Links */}
           <div className="flex flex-1 items-center justify-between">
-            <div className="flex shrink-0 items-center font-bold text-xl tracking-wider text-indigo-400">
+            <div className="flex shrink-0 items-center font-bold text-xl tracking-wider text-emerald-400">
               Hallo
             </div>
             <div className="hidden sm:ml-8 sm:block">
@@ -48,7 +48,7 @@ export default function Navbar() {
                     href={item.href}
                     className={classNames(
                       item.current 
-                        ? 'bg-indigo-600/40 text-white border border-indigo-500/40' 
+                        ? 'bg-emerald-500/20 text-white border border-emerald-500/30' 
                         : 'text-slate-300 hover:bg-white/10 hover:text-white',
                       'rounded-lg px-3 py-1.5 text-sm font-medium transition'
                     )}
@@ -63,7 +63,7 @@ export default function Navbar() {
       </div>
 
       {/* Mobile Drawer */}
-      <DisclosurePanel className="sm:hidden bg-slate-900/95 backdrop-blur-xl border-b border-white/10 pointer-events-auto">
+      <DisclosurePanel className="sm:hidden bg-emerald-950/50 backdrop-blur-xl border-b border-white/10 pointer-events-auto">
         <div className="space-y-1 px-2 pt-2 pb-3">
           {navigation.map((item) => (
             <DisclosureButton
@@ -71,7 +71,7 @@ export default function Navbar() {
               as="a"
               href={item.href}
               className={classNames(
-                item.current ? 'bg-indigo-600/40 text-white' : 'text-slate-300 hover:bg-white/10 hover:text-white',
+                item.current ? 'bg-emerald-400/30 text-white' : 'text-slate-300 hover:bg-white/10 hover:text-white',
                 'block rounded-md px-3 py-2 text-base font-medium'
               )}
             >
