@@ -8,6 +8,7 @@ export default function Experience() {
             </h2>
             <ul className="timeline timeline-snap-icon timeline-vertical max-md:timeline-compact">
                 <li>
+                    <hr className="bg-slate-600"/>
                     <div className="timeline-middle">
                         <svg
                             xmlns="http://www.w3.org/2000/svg"
@@ -30,10 +31,10 @@ export default function Experience() {
                             Explored microcontrollers using Arduino. Built hands-on hardware projects integrating sensors, actuators, and basic circuit design to bridge the gap between hardware and software logic.
                         </p>
                     </div>
-                    <hr />
+                    <hr className="bg-slate-600"/>
                 </li>
                 <li>
-                    <hr />
+                    <hr className="bg-slate-600"/>
                     <div className="timeline-middle">
                         <svg
                             xmlns="http://www.w3.org/2000/svg"
@@ -55,11 +56,11 @@ export default function Experience() {
                             Designed, tested, and optimized structured prompts to improve LLM accuracy, output consistency, and task automation. Focused on context framing, fine-tuning responses, and integrating generative AI workflows into software applications.
                         </p>
                     </div>
-                    <hr />
+                    <hr className="bg-slate-600"/>
                 </li>
 
                 <li>
-                    <hr />
+                    <hr className="bg-slate-600"/>
                     <div className="timeline-middle">
                         <svg
                             xmlns="http://www.w3.org/2000/svg"
@@ -81,10 +82,9 @@ export default function Experience() {
                             Gained practical exposure to core security domains, digital forensics, and threat analysis. Worked with penetration testing tools, investigated digital evidence integrity, and explored vulnerability assessment techniques to strengthen system security.
                         </p>
                     </div>
-                    <hr />
+                    <hr className="bg-slate-600"/>
                 </li>
                 <li>
-                    <hr />
                     <div className="timeline-middle">
                         <svg
                             xmlns="http://www.w3.org/2000/svg"
