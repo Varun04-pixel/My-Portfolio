@@ -17,7 +17,7 @@ export default function Msg() {
                         Terminal <time className="ml-1 text-[10px] opacity-50 sm:text-xs">{mountTime}</time>
                     </div>
                     <div className="chat-bubble bg-[#020618] text-sm text-slate-100 sm:text-base">
-                        Portfolio access requested. Initiating security scan...
+                        Hey Varun, someone's here.
                     </div>
                     <div className="chat-footer mt-1 opacity-50 text-slate-400">
                         <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsTAAALEwEAmpwYAAAAz0lEQVR4nO2SSwrCMBCGewE3KornEOmM4A1sxi68hLhx4yU8kltduNGCr2uodbKtpLYQanw0CILkW/4M3x8y43kOx88I/LgZAI8/zUvLBfKBUCaEPHqXlyLEuEEgd0oiQEb99qX+Ki8tFyC3Jrkp/zM5gZyGvWurmAd+3CTkfSbZDDrnmiGP8tyIAJ6kmwc+6iVfkSvUgBrUS3QJgVynM92kUlr+rORBDjy7/7eF3FhSeDllN24t10sIeUHI8yGcqnmeXgzKlQBeWssdDs+GG5ArBLHwkjxhAAAAAElFTkSuQmCC" alt="external-double-check-social-media-regular-kawalan-studio" />
@@ -34,10 +34,10 @@ export default function Msg() {
                         </div>
                     </div>
                     <div className="chat-header mb-1 text-sm font-medium text-slate-300 sm:mb-2">
-                        Me <time className="ml-1 text-[10px] opacity-50 sm:text-xs">{mountTime}</time>
+                        Varun <time className="ml-1 text-[10px] opacity-50 sm:text-xs">{mountTime}</time>
                     </div>
                     <div className="chat-bubble bg-emerald-500/20 text-right text-sm text-white sm:text-base">
-                        Access granted. Welcome to my portfolio!
+                        Oh hey! Welcome to my portfolio
                     </div>
                     <div className="chat-footer opacity-50 text-slate-400">
                         <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsTAAALEwEAmpwYAAAAz0lEQVR4nO2SSwrCMBCGewE3KornEOmM4A1sxi68hLhx4yU8kltduNGCr2uodbKtpLYQanw0CILkW/4M3x8y43kOx88I/LgZAI8/zUvLBfKBUCaEPHqXlyLEuEEgd0oiQEb99qX+Ki8tFyC3Jrkp/zM5gZyGvWurmAd+3CTkfSbZDDrnmiGP8tyIAJ6kmwc+6iVfkSvUgBrUS3QJgVynM92kUlr+rORBDjy7/7eF3FhSeDllN24t10sIeUHI8yGcqnmeXgzKlQBeWssdDs+GG5ArBLHwkjxhAAAAAElFTkSuQmCC" alt="external-double-check-social-media-regular-kawalan-studio" />
