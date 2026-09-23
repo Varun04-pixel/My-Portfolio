@@ -3,7 +3,7 @@ import Card3D from "./Card3D";
 const skillCategories = [
     {
         title: "LANGUAGES",
-        skills: ["python", "java", "javascript"],
+        skills: ["python", "c", "java", "javascript"],
         progress: 53,
         level: "Intermidiate (4 GB)"
     },

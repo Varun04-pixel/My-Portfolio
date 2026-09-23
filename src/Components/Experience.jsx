@@ -50,7 +50,7 @@ export default function Experience() {
                     </div>
                     <div className="timeline-end md:mb-10">
                         <time className="font-mono italic">2026 <span className="opacity-75">April-May</span></time>
-                        <div className="text-lg font-black">Prompt Engineering Intern</div>
+                        <div className="text-lg font-black">Prompt Engineering</div>
                         <time className="font-mono italic underline underline-offset-2">Future Intern</time>
                         <p className="mt-1 max-w-xs text-sm leading-relaxed text-slate-400 sm:text-[15px]">
                             Designed, tested, and optimized structured prompts to improve LLM accuracy, output consistency, and task automation. Focused on context framing, fine-tuning responses, and integrating generative AI workflows into software applications.
